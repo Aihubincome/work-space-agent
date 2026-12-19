@@ -1,4 +1,4 @@
-# Work Space Agent
+# Work Super Agent
 
 Private desktop tool that publishes my own videos to my own YouTube channels.
 

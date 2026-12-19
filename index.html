@@ -3,43 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work Space Agent</title>
+<title>Work Super Agent</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><nav><a class="brand" href="index.html">Work Space Agent</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<header><nav><a class="brand" href="index.html">Work Super Agent</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
 <main>
-<h1>Work Space Agent</h1>
+<h1>Work Super Agent</h1>
 <p class="muted">A private desktop tool for publishing videos to my own YouTube channels.</p>
 
 <div class="card">
-<p>Work Space Agent is a Windows desktop application made and used by one independent creator. It helps me prepare my own short videos and story videos, and publish them to the YouTube channels that I own, on a schedule that I choose.</p>
+<p>Work Super Agent is a Windows desktop application made and used by one independent creator. It keeps my own finished videos and the schedule I set, publishes them to the YouTube channels that I own, and shows me how they perform.</p>
 <p>It is not a public service: there are no sign-ups and no other users. It only works with channels that I have authorized myself with Google OAuth.</p>
 </div>
 
-<h2>What it does with YouTube</h2>
+<h2>What it does with YouTube API Services</h2>
 <ul>
 <li><b>Upload my own videos</b> (YouTube Data API <code>videos.insert</code>) with title, description, tags, privacy status, scheduled publish time and the altered or synthetic content disclosure when it applies.</li>
-<li><b>Read statistics of my own videos</b> (<code>videos.list</code>, part <code>statistics</code>): view and like counts, so I can see which videos do well.</li>
+<li><b>Read statistics of my own videos</b> (<code>videos.list</code>, part <code>statistics</code>): view and like counts.</li>
+<li><b>Read estimated revenue of my own channels</b> (YouTube Analytics API).</li>
 </ul>
 
 <h2>What it does not do</h2>
 <ul>
 <li>It does not access other people's channels or data.</li>
 <li>It does not download, copy or re-host YouTube videos.</li>
-<li>It does not show YouTube data to anyone else, sell it or share it.</li>
+<li>It does not sell or share YouTube data, and shows no ads.</li>
 </ul>
 
 <h2>How it works</h2>
 <ol>
-<li>I sign in once with my Google account through Google's OAuth consent screen and allow the <code>youtube.upload</code> and <code>youtube.readonly</code> scopes.</li>
+<li>I sign in once with my Google account through Google's OAuth consent screen.</li>
 <li>The app stores the OAuth token encrypted on my own computer (Windows DPAPI).</li>
 <li>When a video I made is ready and its scheduled time comes, the app uploads it to my channel.</li>
-<li>Once a day it reads the view and like counts of my uploaded videos.</li>
+<li>Regularly it reads the views, likes and revenue of my own channels and shows them on my private dashboard.</li>
 </ol>
 
+<p>Upload module source: <a href="https://github.com/Aihubincome/work-space-agent/blob/main/youtube_upload.py">youtube_upload.py</a></p>
 <p>Contact: <a href="mailto:pondpond125@gmail.com">pondpond125@gmail.com</a></p>
 </main>
-<footer>Work Space Agent · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
+<footer>Work Super Agent · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer>
 </body>
 </html>

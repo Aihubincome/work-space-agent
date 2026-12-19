@@ -1,4 +1,4 @@
-"""Work Space Agent — YouTube upload module (complete, standalone, working).
+"""Work Super Agent — YouTube upload module (complete, standalone, working).
 
 Uploads one of my own videos to my own YouTube channel with the YouTube Data API v3
 (videos.insert, resumable upload), then reads its statistics (videos.list).
